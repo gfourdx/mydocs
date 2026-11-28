@@ -8,14 +8,6 @@
 
 [crDroid](https://crdroid.net/downloads)
 
-[dotOS](https://www.droidontime.com/devices)
-
-[Havoc-OS](https://havoc-os.com/download)
-
-[PixelExperience](https://download.pixelexperience.org/)
-
-[Resurrection Remix OS](https://resurrectionremix.com/)
-
 ## TWRP
 
 [TWRP](https://twrp.me/Devices/)
@@ -42,8 +34,6 @@ Gapps各版本区别
 | pico  | 包含最迷你的 Google 服务框架, 但由于框架并非完整, 部分 GApps可能无法运行 |
 
 [NikGapps](https://nikgapps.com/downloads)
-
-[FlameGApps](https://flamegapps.github.io/)
 
 [BiTGApps](https://bitgapps.github.io/)
 
