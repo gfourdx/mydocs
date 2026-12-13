@@ -35,6 +35,10 @@ RUN sed -i "s/#PermitRootLogin prohibit-password/PermitRootLogin yes/" /etc/ssh/
     && sed -i "s/#PermitEmptyPasswords no/PermitEmptyPasswords yes/" /etc/ssh/sshd_config \
     && passwd -d root
 
+ENV https_proxy="http://host.docker.internal:7890"
+ENV http_proxy="http://host.docker.internal:7890"
+ENV all_proxy="socks5://host.docker.internal:7890"
+
 # 开放端口
 EXPOSE 22
 
@@ -42,5 +46,5 @@ EXPOSE 22
 CMD ["/usr/sbin/sshd", "-D"]
 
 # docker build -t deve .
-# docker run -d --name debian --restart unless-stopped -h debian -p 22:22 deve
+# docker run -d --name deve --restart unless-stopped -h deve -p 22:22 deve
 ```
